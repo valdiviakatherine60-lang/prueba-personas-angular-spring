@@ -1,0 +1,20 @@
+# Angular / Node
+node_modules/
+dist/
+.angular/
+npm-debug.log
+
+# Spring Boot / Java
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
